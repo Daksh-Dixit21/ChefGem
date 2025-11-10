@@ -1,0 +1,20 @@
+{
+  "name": "chefgem",
+  "scripts": {
+    "start": "vite",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "19.0.0-rc-8b08e99e-20240713",
+    "react-dom": "19.0.0-rc-8b08e99e-20240713",
+    "@google/generative-ai": "^0.14.1",
+    "react-markdown": "9.0.1",
+    "vite": "latest",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "*"
+  }
+}
